@@ -493,7 +493,7 @@ This architecture has been approved but has not yet been deployed or tested.
 
 ## Next Phase
 
-Phase 2 will focus on implementing the distributed lab architecture and deploying core Windows domain infrastructure.
+Phase 2 will focus on implementing the WireGuard VPN & Hyper-V Infrastructure.
 
 Planned objectives:
 
@@ -506,17 +506,5 @@ Planned objectives:
 - Routing and firewall integration
 
 - Network isolation verification
-
-- Windows Server deployment
-
-- Active Directory Domain Services
-
-- DNS configuration
-
-- Windows client deployment
-
-- Domain joining
-
-- Group Policy administration
 
 ---
