@@ -487,9 +487,9 @@ This architecture has been approved but has not yet been deployed or tested.
 
 ### Remaining
 
-- [ ] Store network and firewall documentation.
-- [ ] Export and securely store OPNsense configuration backup.
-- [ ] Shut down and retain the temporary test VM.
+- ~~Store network and firewall documentation.~~
+- ~~Export and securely store OPNsense configuration backup.~~
+- ~~Shut down and retain the temporary test VM.~~
 
 ## Next Phase
 
