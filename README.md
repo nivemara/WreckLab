@@ -31,6 +31,7 @@ WreckLab is divided into separate documentation areas:
 - Phase 0: The Machine ✅
 - Phase 1: Base Infrastructure ✅
 - Phase 1.5: Network Segregation & Security ✅
+- Phase 2: Wireguard and Hyper-V Infrastructure 🚧
 
 ---
 
